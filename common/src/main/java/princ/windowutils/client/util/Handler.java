@@ -51,7 +51,7 @@ public class Handler {
         this.handle = window.handle();
         boolean borderless = GLFW.glfwGetWindowAttrib(this.handle, GLFW.GLFW_DECORATED) == GLFW.GLFW_FALSE;
         boolean maximized = GLFW.glfwGetWindowAttrib(this.handle, GLFW.GLFW_MAXIMIZED) == GLFW.GLFW_TRUE;
-        return new WindowState(borderless, maximized, window.getWidth(), window.getHeight(), window.getX(), window.getY());
+        return new WindowState(borderless, maximized, window.getScreenWidth(), window.getScreenHeight(), window.getX(), window.getY());
     }
 
     public void apply(Window window, Preset preset) {
