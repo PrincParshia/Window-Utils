@@ -54,7 +54,7 @@ public class Handler {
         long flags = SDL_GetWindowFlags(this.handle);
         boolean borderless = (flags & SDL_WINDOW_BORDERLESS) != 0;
         boolean maximized = (flags & SDL_WINDOW_MAXIMIZED) != 0;
-        return new WindowState(borderless, maximized, window.getWidth(), window.getHeight(), window.getX(), window.getY());
+        return new WindowState(borderless, maximized, window.getScreenWidth(), window.getScreenHeight(), window.getX(), window.getY());
     }
 
     public void apply(Window window, Preset preset) {
