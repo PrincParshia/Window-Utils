@@ -21,13 +21,13 @@ side = "BOTH"
 [[dependencies.${mod_id}]]
 modId = "minecraft"
 type = "required"
-versionRange = "[${minecraft_version}]"
+versionRange = "[${minecraft_version_min}, {minecraft_version_max}]"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.${mod_id}]]
 modId = "fzzy_config"
 type = "required"
-versionRange = "(,)"
+versionRange = "*"
 ordering = "NONE"
 side = "BOTH"
